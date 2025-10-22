@@ -1,0 +1,53 @@
+🧩 What is Metadata?
+
+Metadata means “data about data.”
+In a web page, metadata is information about the page itself, not visible to users but used by:
+
+Browsers 🧭
+
+Search engines 🔍
+
+Social media platforms 📱
+
+
+What is Open Graph (OG)?
+
+Open Graph (OG) is a protocol created by Facebook (and used by Twitter, LinkedIn, etc.)
+It defines how your page should look when shared on social media — title, description, image, etc.
+
+### Summary
+
+Metadata → helps search engines understand and rank your page.
+
+Open Graph → helps social platforms display beautiful previews when shared.
+
+Both live in the <head> tag and make your website look professional and SEO-friendly.
+
+🤖 What is "robots" in web development?
+
+The term “robots” refers to web crawlers or web spiders — automated programs (usually from search engines like Google, Bing, etc.) that visit and scan your website.
+
+Their job is to:
+
+Read your web pages 🧭
+
+Understand their content 📄
+
+Index them in search engines 🔍
+
+Example of such robots:
+
+Googlebot → Google’s crawler
+
+Bingbot → Bing’s crawler
+
+DuckDuckBot → DuckDuckGo’s crawler
+
+
+What Is a Canonical Tag?
+
+A canonical tag (<link rel="canonical">) is an HTML tag that tells search engines which version of a page is the "main" or "original" version when there are duplicate or similar pages.
+
+It’s like saying to Google:
+
+“Hey, there may be multiple versions of this content, but this one is the main version you should index.”
